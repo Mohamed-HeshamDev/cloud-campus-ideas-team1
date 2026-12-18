@@ -1,9 +1,7 @@
 # Cloud Campus Ideas: Shared Course Materials Space
 
 ## Problem
-Students currently receive course materials through scattered channels such as
-WhatsApp groups, emails, and personal drives. Files get lost, versions get mixed
-up, and new students often cannot find the latest lecture notes.
+Students currently receive course materials through scattered channels such as WhatsApp groups, emails, and personal drives, so files get lost and versions get mixed up. For example, a student may miss an updated lecture file posted in a group they did not check. As a result, new students often cannot find the latest lecture notes.
 
 ## Proposed Idea
 - A single cloud storage space organized by course and semester
@@ -16,6 +14,6 @@ up, and new students often cannot find the latest lecture notes.
 University students and course instructors.
 
 ## Benefits
-- **Saves time:** students find all materials in one place instead of searching chats.
+- **Saves time:** students find all materials in one place, and instructors upload each file once.
 - **Reduces confusion:** everyone sees the latest version of each file.
 - **Easy access:** available from any device with an internet connection.
