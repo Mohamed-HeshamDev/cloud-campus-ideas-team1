@@ -14,3 +14,8 @@ up, and new students often cannot find the latest lecture notes.
 
 ## Target Users
 University students and course instructors.
+
+## Benefits
+- **Saves time:** students find all materials in one place instead of searching chats.
+- **Reduces confusion:** everyone sees the latest version of each file.
+- **Easy access:** available from any device with an internet connection.
